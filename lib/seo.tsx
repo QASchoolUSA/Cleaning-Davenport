@@ -97,6 +97,12 @@ export function serviceJsonLd(input: {
       "@type": "LocalBusiness",
       name: siteConfig.name,
       url: siteConfig.url,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: siteConfig.address.city,
+        addressRegion: siteConfig.address.state,
+        addressCountry: siteConfig.address.country,
+      },
     },
     areaServed: {
       "@type": "City",

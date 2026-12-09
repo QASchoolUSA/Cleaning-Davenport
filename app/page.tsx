@@ -52,7 +52,7 @@ export default function HomePage() {
             Davenport, FL · Pay after cleaning
           </p>
           <h1 className="max-w-3xl font-display text-5xl leading-[1.05] text-white sm:text-6xl md:text-7xl">
-            {siteConfig.name}
+            Professional Cleaning in Davenport, FL
           </h1>
           <p className="mt-5 max-w-xl text-lg text-white/85 sm:text-xl">
             Professional house, apartment, Airbnb, and deep cleaning — with a
